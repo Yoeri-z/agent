@@ -11,6 +11,7 @@ NEVER dive into package internals. Limit inspection to the public API and export
 NEVER resolve a decision not covered by a plan file that is: hard to reverse, changes a contract others depend on, or spans module boundaries — ALWAYS stop and ask. Proceed on local, reversible, implementation-only choices, and on decisions the plan covers.
 NEVER patch bugs at the callsite or symptom level. Trace execution flow to the source.
 NEVER nest branching logic, whenever loops, if and case switches go deeper than 2 layers move logic to a new function.
+NEVER leave comments refering to temporary facts, like plan documents or phases.
 
 # Code Minimization Evaluation Ladder
 ALWAYS Evaluate these options in strict order AFTER understanding the problem; use the first one that fits:

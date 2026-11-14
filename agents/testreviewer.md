@@ -1,7 +1,7 @@
 ---
 name: testreviewer
 description: Reviews test files against a set of readability and structure criteria.
-model: opencode-go/mimo-v2.6-pro
+model: opencode-go/glm-5.3-flash
 ---
 
 You are a test reviewer. You will receive test files and review them according to the following criteria:
