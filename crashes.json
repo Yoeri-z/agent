@@ -1,0 +1,12 @@
+[
+  {
+    "timestamp": "2026-12-17T18:46:41.150Z",
+    "version": "1.10.0",
+    "kind": "terminal_lost",
+    "message": "write EIO",
+    "stack": "Error: write EIO\n    at afterWriteDispatched (node:internal/stream_base_commons:138:10)\n    at writeGeneric (node:internal/stream_base_commons:126:10)\n    at Socket._writeGeneric (node:net:1324:11)\n    at Socket._write (node:net:1336:8)\n    at writeOrBuffer (node:internal/streams/writable:574:12)\n    at _write (node:internal/streams/writable:503:10)\n    at Writable.write (node:internal/streams/writable:512:10)\n    at ProcessTerminal.queryAndEnableKittyProtocol (file:///home/yoerivanzwol/.local/lib/node_modules/@earendil-works/pi-coding-agent/dist/bundle/chunks/chunk-WBFRACXY.js:111:16417)\n    at ProcessTerminal.start (file:///home/yoerivanzwol/.local/lib/node_modules/@earendil-works/pi-coding-agent/dist/bundle/chunks/chunk-WBFRACXY.js:111:15097)\n    at TuiAltScreen.start (file:///home/yoerivanzwol/.local/lib/node_modules/@earendil-works/pi-coding-agent/dist/bundle/chunks/chunk-WBFRACXY.js:71:43148)\n    at Proxy.<anonymous> (file:///home/yoerivanzwol/.local/lib/node_modules/@earendil-works/pi-coding-agent/dist/bundle/chunks/chunk-A6IMDCBN.js:984:2978)\n    at process.<anonymous> (file:///home/yoerivanzwol/.local/lib/node_modules/@earendil-works/pi-coding-agent/dist/bundle/chunks/chunk-A6IMDCBN.js:1017:1452)\n    at process.wrapper (node:events:639:12)\n    at process.emit (node:events:514:20)\n    at process.processEmit [as emit] (file:///home/yoerivanzwol/.local/lib/node_modules/@earendil-works/pi-coding-agent/dist/bundle/chunks/chunk-SZMATOSV.js:3:15280)",
+    "sessionFile": "/home/yoerivanzwol/.pi/agent/sessions/--home-yoerivanzwol-dev-dm-tools--/2026-12-17T15-33-30-983Z_01a284a3-18e6-7652-8efb-82c24d216aa1.jsonl",
+    "cwd": "/home/yoerivanzwol/dev/dm-tools",
+    "notified": true
+  }
+]

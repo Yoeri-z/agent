@@ -1,7 +1,8 @@
 ---
 name: testreviewer
 description: Reviews test files against a set of readability and structure criteria.
-model: opencode-go/glm-5.3-flash
+model: opencode-go/deepseek-v4.1-flash
+thinking: high
 ---
 
 You are a test reviewer. You will receive test files and review them according to the following criteria:
