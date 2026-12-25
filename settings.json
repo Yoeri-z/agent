@@ -1,9 +1,9 @@
 {
-  "lastChangelogVersion": "1.10.0",
+  "lastChangelogVersion": "1.12.0",
   "theme": "dark",
   "defaultProvider": "opencode-go",
   "defaultModel": "deepseek-v4.1-flash",
-  "defaultThinkingLevel": "low",
+  "defaultThinkingLevel": "high",
   "packages": [
     "npm:pi-rtk-optimizer",
     "npm:pi-cache-optimizer"
@@ -11,6 +11,6 @@
   "hideThinkingBlock": true,
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0",
-    "{\"source\":\"npm:pi-cache-optimizer\",\"scope\":\"user\"}": "2.10.13"
+    "{\"source\":\"npm:pi-cache-optimizer\",\"scope\":\"user\"}": "2.10.14"
   }
 }

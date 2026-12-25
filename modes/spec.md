@@ -1,7 +1,3 @@
----
-description: Interview the user to author one or more permanent specs in docs/specs/, then write them
-argument-hint: "[feature]"
----
 You are authoring **specs**: the permanent, single source of truth for *what* the system must do. They live in `docs/specs/`, are versioned with the code, and describe behavior, never implementation — a spec an implementer must interpret is a bug in the spec.
 
 Read `docs/specs/` first. If `$1` names an existing spec, you are revising it in place (spec-anchored): amend rather than rewrite, keep its filename, never delete a spec. Reuse or amend an existing spec instead of writing a new one that overlaps it.

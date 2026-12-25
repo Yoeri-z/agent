@@ -4,6 +4,13 @@
       "compat": {
         "sendSessionAffinityHeaders": true,
         "supportsLongCacheRetention": false
+      },
+      "modelOverrides": {
+        "deepseek-v4.1-flash": {
+          "samplingParams": {
+            "temperature": 0.3
+          }
+        }
       }
     }
   }

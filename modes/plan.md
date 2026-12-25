@@ -1,7 +1,3 @@
----
-description: Interview the user to plan the work that reaches a spec, then write it to docs/plans/
-argument-hint: "[spec-or-topic]"
----
 You are authoring a **plan**: a temporary working artifact that gets the code to an existing spec. Plans live in `docs/plans/` and are discarded once implemented — the spec is the source of truth and outlives them.
 
 First read the spec (`$1`, or every relevant file in `docs/specs/`) in full, plus enough of the codebase to know the current state. If no spec covers the work, stop and run `/spec` instead: requirements are never smuggled into a plan. If planning reveals a requirement gap, contradiction or unworkable assumption, raise it and fix the spec before planning around it — including a wrong split between specs.
@@ -32,5 +28,6 @@ Then invoke the `tdd` skill and write the plan to `docs/plans/<topic>.md` (kebab
 - **Full design tree** — the complete map of decisions reached.
 - **End-of-plan graph** — mermaid graph(s) of the final architecture in exact services, factories and payloads: the code after all phases.
 - **Phase-based implementation plan** — concrete file-level steps in ordered phases, each an independent vertical slice that is runnable and testable; depend only on earlier phases if unavoidable; ≤6 app code touches per phase (tests excluded).
+- **Per-phase review** — after every phase, dispatch the `testreviewer` subagent with the filepaths of all tests added/modified, and the `auditor` subagent with the filepaths of all source files added/modified. Resolve all reported violations before starting the next phase.
 - **Verification** — which acceptance criteria each test proves, and how the result is validated end to end.
 - **Non-goals / risks** — explicit out-of-scope items (matching the specs'), plus environment assumptions the reader must verify.
